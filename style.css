@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&family=DynaPuff:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.bg-body-tertiary {
+    background-color: rgb(203, 255, 255) !important;
+}
+.main-page{
+    background-color: rgb(203, 255, 255);
+    font-family: "Montserrat", sans-serif;
+}
+.container-fluid{
+    background-color: #bce8d3;
+    height: 150px;
+}
+.navbar-brand{
+    margin-left: 50px;
+    font-size: 50px;
+    color: #47644e;
+}
+.nav-link{
+    margin-left: 50px;
+    font-size: 20px;
+}
+.navbar-nav{
+    margin-left: 400px;
+    color: #47644e;
+}
+.cards{
+    margin: 50px 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+.card{
+    background-color: #47644e;
+    border: solid 2px #bce8d3;
+    padding: 10px;
+    color: white;
+}
+.quote{
+    margin: 100px 250px;
+    font-size: 20px;
+    display: flex;
+    text-align: center;
+    font-family: "DynaPuff", system-ui;
+
+}
+.quote-container{
+
+}
+.foot{
+    height: 200px;
+    background-color: #bce8d3;
+    padding: 70px 150px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.footer-text{
+    font-size: 30px;
+    color: #47644e;
+}
+.footer-btn{
+    border-radius: 20px;
+    background-color: #47644e;
+    color: white;
+}
+.credit{
+    text-decoration: none;
+    color:#47644e;
+}
+
+.Header{
+    text-align: center;
+    margin: 50px 0px;
+    font-family: "DynaPuff", system-ui;
+}
+.history_sections{
+    display: flex;
+    flex-direction: row;
+    padding: 50px 100px;
+}
+.history_text{
+    font-size: 20px;
+    padding: 30px;
+}
+.history_img{
+    border-radius: 10px;
+    border: solid 5px #47644e;
+}
+.table{
+    margin: 20px 90px 50px 120px;
+    height: 500px;
+    width: 1200px;
+}
+table{
+    background-color: #bce8d3 !important;
+}
+.impact{
+    width: 1000px;
+    margin: 20px 220px;
+    border-radius: 5px;
+    border: solid 5px #47644e;
+}
+.tape{
+    margin: 50px
+}
+.input{
+    width: 700px;
+}
+.tape_btn{
+    width:100px;
+    height: 50px;
+}
+
+@media (max-width:375px) {
+    .navbar-brand{
+        margin-left: 5px;
+        font-size: 15px;
+        color: #47644e;
+    }
+    .nav-link{
+        margin-left: 0px;
+        font-size: 10px;
+
+    }
+    .navbar-nav{
+        color: #47644e;
+        display: flex;
+        flex-direction: column;
+            margin-left: 0px;
+        
+    }
+    .cards{
+        margin: 5px 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        
+    }
+    .card{
+        background-color: #47644e;
+        border: solid 2px #bce8d3;
+        padding: 10px;
+        color: white;
+    }
+    .quote{
+        margin: 10px 25px;
+        font-size: 10px;
+        display: flex;
+        text-align: center;
+        font-family: "DynaPuff", system-ui;
+
+    }
+    .foot{
+        height: 10px;
+        padding: 5px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        background-color: #bce8d3;
+    }
+
+    .Header{
+        text-align: center;
+        margin: 5px 0px;
+        font-family: "DynaPuff", system-ui;
+    }
+    .history_sections{
+        display: flex;
+        flex-direction: column;
+        padding: 20px 10px;
+    }
+    .history_text{
+        font-size: 15px;
+        padding: 3px;
+    }
+    .history_img{
+        border-radius: 10px;
+        border: solid 5px #47644e;
+    }
+
+    .table{
+    margin: 2px 9px 5px 12px;
+    height: 1000px;
+    width: 350px;
+    font-size: 10px;
+    }
+    table{
+        background-color: #bce8d3 !important;
+    }
+    .impact{
+        width: 300px;
+        margin: 10px 22px;
+        border-radius: 5px;
+        border: solid 5px #47644e;
+    }
+
+    .tape{
+        margin: 5px
+    }
+    .input{
+        width: 100px;
+    }
+    .tape_btn{
+        width: 100px;
+        height: 50px;
+        font-size: 10px;
+    }
+
+}

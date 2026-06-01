@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="main-page">
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="finalproject.html">The Turing Machine</a>
+
+      <div class="navbar-nav">
+        <a class="nav-link" href="page1.html">History</a>
+        <a class="nav-link" href="page2.html">How it works</a>
+        <a class="nav-link" href="page3.html">Impact</a>
+      </div>
+
+  </div>
+</nav>
+
+<h2 class="Header"> How it Works </h2>
+<table class="table table-bordered align-middle">
+  <tbody>
+    <tr>
+        <th scope="row">The Tape </th>
+        <td> A tape divided into cells, one next to the other. Each cell contains a symbol from some finite alphabet.</th>
+        <td>The alphabet contains a special blank symbol and one or more other symbols. The tape is assumed to be arbitrarily extendable to the left and to the right, so that the Turing machine is always supplied with as much tape as it needs for its computation.</td>
+        <td>Cells that have not been written before are assumed to be filled with the blank symbol. In some models the tape has a left end marked with a special symbol; the tape extends or is indefinitely extensible to the right.</td>
+    </tr>
+    <tr>
+      <th scope="row"> The State </th>
+      <td>A head that can read and write symbols on the tape and move the tape left and right one (and only one) cell at a time.</td>
+      <td>A state register that stores the state of the Turing machine, one of finitely many. Among these is the special start state with which the state register is initialised.</td>
+      <td>These states, writes Turing, replace the "state of mind" a person performing computations would ordinarily be in.</td>
+    </tr>
+    <tr>
+      <th scope="row">The Table</th>
+        <td>A finite table of instructions that, given the state the machine is currently in and the symbol it is reading on the tape (the symbol currently under the head), tells the machine to do the following in sequence (for the 5-tuple models).</td>
+        <td>Erase or write a symbol.</td>
+        <td>Assume the same or a new state as prescribed.</td>
+    </tr>
+
+  </tbody>
+</table>
+
+<div class="tape">
+  <input type="number" class="input" id="user_selector" placeholder="Choose a number between 1 and 15 as a place to select a number from the tape">
+  <button id="btn" class="tape_btn"> Get number</button>
+  <p id="outputs"> Your number is : </p>
+</div>
+
+
+
+<footer class="foot"> 
+  <div class="footer-left">
+    <p class="footer-text"> Site created by Athena Shevorykin </p>
+    <br>
+    <a href="https://en.wikipedia.org/wiki/Turing_machine" class="credit"> Text from Wikipedia</a>
+  </div>
+  <div class="footer-right">
+    <button id="dark-mode" class="footer-btn"> Dark Mode</button>
+  </div>
+</footer>
+
+</div>
+</body>
+</html>
